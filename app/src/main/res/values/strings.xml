@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PocketNews</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_main">MainActivity</string>
+
+    <string name="slow_internet_connection">Slow internet connection</string>
+    <string name="error_bad_request">Bad Request</string>
+</resources>
