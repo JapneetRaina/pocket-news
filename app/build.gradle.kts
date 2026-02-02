@@ -18,7 +18,7 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField("String", "51950e253923487e9b7c06fdc43e2e91", "\"${property("51950e253923487e9b7c06fdc43e2e91")}\"")
+//        buildConfigField("String", "51950e253923487e9b7c06fdc43e2e91", "\"${property("51950e253923487e9b7c06fdc43e2e91")}\"")
 
     }
 
